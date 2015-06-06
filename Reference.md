@@ -188,7 +188,7 @@ A phase of 0 indicates the signals are exactly in sync, while a phase of 1 indic
     Serial.println(phase);
 
 ## Auxiliary functionality
-### enableSignOutput
+### enableSignOutput()
 #### Description
 Configures the auxiliary connector on the Tsunami to output a square wave. The square wave is high when the output signal on the main connector is above its midpoint, and low when the output signal is below its midpoint. This is a convenient way to generate a 5V square wave from the Tsunami.
 
@@ -197,14 +197,14 @@ Note that when generating high frequency signals above about 1MHz, the square wa
 #### Syntax
     Tsunami.enableSignOutput()
 
-### disableSignOutput
+### disableSignOutput()
 #### Description
 Disables sign output on the Tsunami's auxiliary connector. See [enableSignOutput](#enableSignOutput) for details.
 
 #### Syntax
     Tsunami.disableSignOutput()
 
-### enableAuxiliaryFiltering
+### enableAuxiliaryFiltering()
 #### Description
 Signals output on the Tsunami's auxiliary connector can optionally be filtered, or rectified, to produce a voltage instead of a square wave. This function enables this filtering.
 
