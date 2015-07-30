@@ -2,7 +2,7 @@
 
 Consult the Installation section for advice on getting started with your Tsunami.
 
-**[Getting Started](GettingStarted)**
+**[Getting Started](Getting-Started)**
 
 Read the Getting Started docs for some easy first steps with the Tsunami.
 
