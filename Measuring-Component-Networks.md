@@ -10,7 +10,7 @@ It's also worth noting that this is very much a "how the sausage is made" type t
     
     void setup() {
         Tsunami.begin();
-        Tsunami.setAmplitude(3.0);
+        Tsunami.setAmplitude(3000);
         Tsunami.enablePhaseMeasurement();
     }
     
