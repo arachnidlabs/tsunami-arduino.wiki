@@ -11,11 +11,10 @@ It's also worth noting that this is very much a "how the sausage is made" type t
     void setup() {
         Tsunami.begin();
         Tsunami.setAmplitude(3000);
-        Tsunami.enablePhaseMeasurement();
     }
     
     void loop() {
-        float frequency = 1000.0;
+        float frequency = 10000.0;
         while(!Serial.available());
         while(frequency < 4000000.0) {
             Tsunami.setFrequency(frequency);
@@ -29,7 +28,7 @@ It's also worth noting that this is very much a "how the sausage is made" type t
         }
     }
 
-First, we define the rate at which we'll scan, as 50 measurements per decade. Then, we set up the Tsunami, enabling it, setting the output voltage to 3 volts peak-peak, and enabling phase measurement. This last one is a separate option because it involves enabling the square-wave output on the auxiliary port.
+First, we define the rate at which we'll scan, as 50 measurements per decade. Then, we set up the Tsunami, enabling it, and setting the output voltage to 3 volts peak-peak.
 
 In the main loop, we wait for a keypress, then starting at 10 kilohertz and going up to 4 megahertz, we step through the frequency range. At each, we set the frequency, wait a while, then measure and output both the amplitude, and the phase of the return signal.
 
